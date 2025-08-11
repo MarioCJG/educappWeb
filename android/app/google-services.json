@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "954732477020",
+    "project_id": "educapp-f4f10",
+    "storage_bucket": "educapp-f4f10.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:954732477020:android:74aed73d2c8cc39bc14499",
+        "android_client_info": {
+          "package_name": "com.educapp.demo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClaLijIvpGMH23WCn0MeN0FpvtsypIafw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:954732477020:android:b490932bf1073a7cc14499",
+        "android_client_info": {
+          "package_name": "com.example.educapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClaLijIvpGMH23WCn0MeN0FpvtsypIafw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:954732477020:android:0f4a581b800ad85ac14499",
+        "android_client_info": {
+          "package_name": "com.example.educapp_web"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClaLijIvpGMH23WCn0MeN0FpvtsypIafw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
